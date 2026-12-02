@@ -1,4 +1,8 @@
 package com.merve.irispca.model;
 
-public record PcaResult() {
+// PCA sonucunu taşıyan nesne
+public record PcaResult(double[] eigenvalues,
+                        double[] explainedVarianceRatio,
+                        double[][] components,
+                        double[][] projectedData) {
 }
