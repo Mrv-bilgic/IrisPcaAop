@@ -1,0 +1,21 @@
+2026-12-02 17:42:52.093 [SÜRE] DatasetLoader.load(..) -> 1,004 ms
+2026-12-02 17:42:52.093 [SÜRE] DatasetDescriber.describe(..) -> 0,441 ms
+2026-12-02 17:42:52.094 [SÜRE] DataPreprocessor.toMatrix(..) -> 0,818 ms
+2026-12-02 17:42:52.095 [SÜRE] DataPreprocessor.standardize(..) -> 0,097 ms
+2026-12-02 17:42:52.103 [SÜRE] PcaService.fit(..) -> 7,865 ms
+2026-12-02 17:42:53.747 [SÜRE] Visualizer.drawScatter(..) -> 1643,685 ms
+2026-12-02 17:42:53.763 [SÜRE] Visualizer.drawExplainedVariance(..) -> 15,901 ms
+2026-12-02 17:42:53.764 [SÜRE] PcaService.fit(..) -> 0,288 ms
+2026-12-02 17:42:53.764 [SÜRE] DataPreprocessor.standardize(..) -> 0,028 ms
+2026-12-02 17:42:53.764 [SÜRE] DatasetLoader.load(..) -> 0,091 ms
+2026-12-02 17:42:53.765 ================ PERFORMANS RAPORU ================
+2026-12-02 17:42:53.765 Metot                                  Çağrı  Hata   Ort(ms)   Min(ms)   Max(ms) Bellek(KB)
+2026-12-02 17:42:53.765 DatasetLoader.load(..)                     2     1     0,548     0,091     1,004          0
+2026-12-02 17:42:53.765 DatasetDescriber.describe(..)              1     0     0,441     0,441     0,441          0
+2026-12-02 17:42:53.765 DataPreprocessor.toMatrix(..)              1     0     0,818     0,818     0,818          0
+2026-12-02 17:42:53.765 DataPreprocessor.standardize(..)           2     1     0,063     0,028     0,097          0
+2026-12-02 17:42:53.765 PcaService.fit(..)                         2     1     4,077     0,288     7,865       2070
+2026-12-02 17:42:53.765 Visualizer.drawScatter(..)                 1     0  1643,685  1643,685  1643,685      18693
+2026-12-02 17:42:53.765 Visualizer.drawExplainedVariance(..)       1     0    15,901    15,901    15,901       2930
+2026-12-02 17:42:53.765 ===================================================
+2026-12-02 17:42:53.766 Performans raporu kaydedildi: output/performance_report.csv

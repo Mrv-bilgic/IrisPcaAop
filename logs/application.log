@@ -1,0 +1,66 @@
+2026-12-02 17:42:51.828 INFO  [IrisPcaApplication] Starting IrisPcaApplication using Java 27 with PID 62739 (/Users/merve/Downloads/IrisPcaAop/target/classes started by merve in /Users/merve/Downloads/IrisPcaAop)
+2026-12-02 17:42:51.829 INFO  [IrisPcaApplication] No active profile set, falling back to 1 default profile: "default"
+2026-12-02 17:42:52.090 INFO  [IrisPcaApplication] Started IrisPcaApplication in 0.438 seconds (process running for 0.668)
+2026-12-02 17:42:52.091 INFO  [LoggingAspect] [BAŞLADI] DatasetLoader.load(..) | parametreler: [iris.csv]
+2026-12-02 17:42:52.092 INFO  [ValidationAspect] [DOĞRULAMA] yüklenen veri geçerli: 150 örnek
+2026-12-02 17:42:52.093 INFO  [TimingAspect] [SÜRE] DatasetLoader.load(..) -> 1,004 ms
+2026-12-02 17:42:52.093 INFO  [LoggingAspect] [BİTTİ] DatasetLoader.load(..) | sonuç: liste(150 eleman)
+2026-12-02 17:42:52.093 INFO  [LoggingAspect] [BAŞLADI] DatasetDescriber.describe(..) | parametreler: [liste(150 eleman)]
+2026-12-02 17:42:52.093 INFO  [DatasetDescriber] Toplam örnek sayısı: 150
+2026-12-02 17:42:52.093 INFO  [DatasetDescriber] Özellik sayısı: 4 sepal_length, sepal_width, petal_length, petal_width
+2026-12-02 17:42:52.093 INFO  [DatasetDescriber] Türlere göre dağılım: {Iris-setosa=50, Iris-versicolor=50, Iris-virginica=50}
+2026-12-02 17:42:52.093 INFO  [DatasetDescriber] sepal_length  min=4,30  max=7,90  ortalama=5,84 (cm)
+2026-12-02 17:42:52.093 INFO  [DatasetDescriber] sepal_width   min=2,00  max=4,40  ortalama=3,06 (cm)
+2026-12-02 17:42:52.093 INFO  [DatasetDescriber] petal_length  min=1,00  max=6,90  ortalama=3,76 (cm)
+2026-12-02 17:42:52.093 INFO  [DatasetDescriber] petal_width   min=0,10  max=2,50  ortalama=1,20 (cm)
+2026-12-02 17:42:52.093 INFO  [TimingAspect] [SÜRE] DatasetDescriber.describe(..) -> 0,441 ms
+2026-12-02 17:42:52.093 INFO  [LoggingAspect] [BİTTİ] DatasetDescriber.describe(..) | sonuç: yok
+2026-12-02 17:42:52.094 INFO  [LoggingAspect] [BAŞLADI] DataPreprocessor.toMatrix(..) | parametreler: [liste(150 eleman)]
+2026-12-02 17:42:52.094 INFO  [ValidationAspect] [DOĞRULAMA] başarılı: DataPreprocessor.toMatrix(..)
+2026-12-02 17:42:52.094 INFO  [TimingAspect] [SÜRE] DataPreprocessor.toMatrix(..) -> 0,818 ms
+2026-12-02 17:42:52.094 INFO  [LoggingAspect] [BİTTİ] DataPreprocessor.toMatrix(..) | sonuç: matris[150x4]
+2026-12-02 17:42:52.095 INFO  [LoggingAspect] [BAŞLADI] DataPreprocessor.standardize(..) | parametreler: [matris[150x4]]
+2026-12-02 17:42:52.095 INFO  [ValidationAspect] [DOĞRULAMA] başarılı: DataPreprocessor.standardize(..)
+2026-12-02 17:42:52.095 INFO  [TimingAspect] [SÜRE] DataPreprocessor.standardize(..) -> 0,097 ms
+2026-12-02 17:42:52.095 INFO  [LoggingAspect] [BİTTİ] DataPreprocessor.standardize(..) | sonuç: matris[150x4]
+2026-12-02 17:42:52.095 INFO  [LoggingAspect] [BAŞLADI] PcaService.fit(..) | parametreler: [matris[150x4], 2]
+2026-12-02 17:42:52.095 INFO  [ValidationAspect] [DOĞRULAMA] başarılı: PcaService.fit(..)
+2026-12-02 17:42:52.103 INFO  [TimingAspect] [SÜRE] PcaService.fit(..) -> 7,865 ms
+2026-12-02 17:42:52.103 INFO  [LoggingAspect] [BİTTİ] PcaService.fit(..) | sonuç: PcaResult
+2026-12-02 17:42:52.103 INFO  [IrisPcaApplication] ------------- PCA SONUÇLARI -------------
+2026-12-02 17:42:52.103 INFO  [IrisPcaApplication] PC1  özdeğer=2,9185  varyans=%72,96  kümülatif=%72,96
+2026-12-02 17:42:52.103 INFO  [IrisPcaApplication] PC2  özdeğer=0,9140  varyans=%22,85  kümülatif=%95,81
+2026-12-02 17:42:52.103 INFO  [IrisPcaApplication] PC3  özdeğer=0,1468  varyans=%3,67  kümülatif=%99,48
+2026-12-02 17:42:52.103 INFO  [IrisPcaApplication] PC4  özdeğer=0,0207  varyans=%0,52  kümülatif=%100,00
+2026-12-02 17:42:52.103 INFO  [IrisPcaApplication] PC1 katsayıları: sepal_length=0,521  sepal_width=-0,269  petal_length=0,580  petal_width=0,565  
+2026-12-02 17:42:52.103 INFO  [IrisPcaApplication] PC2 katsayıları: sepal_length=0,377  sepal_width=0,923  petal_length=0,024  petal_width=0,067  
+2026-12-02 17:42:52.103 INFO  [LoggingAspect] [BAŞLADI] Visualizer.drawScatter(..) | parametreler: [PcaResult, liste(150 eleman)]
+2026-12-02 17:42:53.747 INFO  [TimingAspect] [SÜRE] Visualizer.drawScatter(..) -> 1643,685 ms
+2026-12-02 17:42:53.747 INFO  [LoggingAspect] [BİTTİ] Visualizer.drawScatter(..) | sonuç: output/pca_scatter.png
+2026-12-02 17:42:53.747 INFO  [LoggingAspect] [BAŞLADI] Visualizer.drawExplainedVariance(..) | parametreler: [PcaResult]
+2026-12-02 17:42:53.763 INFO  [TimingAspect] [SÜRE] Visualizer.drawExplainedVariance(..) -> 15,901 ms
+2026-12-02 17:42:53.763 INFO  [LoggingAspect] [BİTTİ] Visualizer.drawExplainedVariance(..) | sonuç: output/explained_variance.png
+2026-12-02 17:42:53.763 INFO  [IrisPcaApplication] ------------- HATA YÖNETİMİ TESTLERİ -------------
+2026-12-02 17:42:53.763 INFO  [LoggingAspect] [BAŞLADI] PcaService.fit(..) | parametreler: [matris[150x4], 7]
+2026-12-02 17:42:53.764 INFO  [TimingAspect] [SÜRE] PcaService.fit(..) -> 0,288 ms
+2026-12-02 17:42:53.764 ERROR [ExceptionHandlingAspect] [HATA] VERİ DOĞRULAMA HATASI | metot: PcaService.fit(..) | mesaj: PcaService.fit(..): bileşen sayısı 1 ile 4 arasında olmalı, gelen: 7
+2026-12-02 17:42:53.764 WARN  [IrisPcaApplication] Test 1 yakalandı: PcaService.fit(..): bileşen sayısı 1 ile 4 arasında olmalı, gelen: 7
+2026-12-02 17:42:53.764 INFO  [LoggingAspect] [BAŞLADI] DataPreprocessor.standardize(..) | parametreler: [matris[2x2]]
+2026-12-02 17:42:53.764 INFO  [TimingAspect] [SÜRE] DataPreprocessor.standardize(..) -> 0,028 ms
+2026-12-02 17:42:53.764 ERROR [ExceptionHandlingAspect] [HATA] VERİ DOĞRULAMA HATASI | metot: DataPreprocessor.standardize(..) | mesaj: DataPreprocessor.standardize(..): satır 1 NaN/sonsuz değer içeriyor
+2026-12-02 17:42:53.764 WARN  [IrisPcaApplication] Test 2 yakalandı: DataPreprocessor.standardize(..): satır 1 NaN/sonsuz değer içeriyor
+2026-12-02 17:42:53.764 INFO  [LoggingAspect] [BAŞLADI] DatasetLoader.load(..) | parametreler: [olmayan_dosya.csv]
+2026-12-02 17:42:53.764 INFO  [TimingAspect] [SÜRE] DatasetLoader.load(..) -> 0,091 ms
+2026-12-02 17:42:53.764 ERROR [ExceptionHandlingAspect] [HATA] DOSYA HATASI | metot: DatasetLoader.load(..) | mesaj: Dosya bulunamadı: olmayan_dosya.csv
+2026-12-02 17:42:53.765 WARN  [IrisPcaApplication] Test 3 yakalandı: Dosya bulunamadı: olmayan_dosya.csv
+2026-12-02 17:42:53.765 INFO  [PERFORMANCE] ================ PERFORMANS RAPORU ================
+2026-12-02 17:42:53.765 INFO  [PERFORMANCE] Metot                                  Çağrı  Hata   Ort(ms)   Min(ms)   Max(ms) Bellek(KB)
+2026-12-02 17:42:53.765 INFO  [PERFORMANCE] DatasetLoader.load(..)                     2     1     0,548     0,091     1,004          0
+2026-12-02 17:42:53.765 INFO  [PERFORMANCE] DatasetDescriber.describe(..)              1     0     0,441     0,441     0,441          0
+2026-12-02 17:42:53.765 INFO  [PERFORMANCE] DataPreprocessor.toMatrix(..)              1     0     0,818     0,818     0,818          0
+2026-12-02 17:42:53.765 INFO  [PERFORMANCE] DataPreprocessor.standardize(..)           2     1     0,063     0,028     0,097          0
+2026-12-02 17:42:53.765 INFO  [PERFORMANCE] PcaService.fit(..)                         2     1     4,077     0,288     7,865       2070
+2026-12-02 17:42:53.765 INFO  [PERFORMANCE] Visualizer.drawScatter(..)                 1     0  1643,685  1643,685  1643,685      18693
+2026-12-02 17:42:53.765 INFO  [PERFORMANCE] Visualizer.drawExplainedVariance(..)       1     0    15,901    15,901    15,901       2930
+2026-12-02 17:42:53.765 INFO  [PERFORMANCE] ===================================================
+2026-12-02 17:42:53.766 INFO  [PERFORMANCE] Performans raporu kaydedildi: output/performance_report.csv

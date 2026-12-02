@@ -1,0 +1,8 @@
+method,calls,failures,avg_ms,min_ms,max_ms,memory_kb
+DatasetLoader.load(..),2,1,0.548,0.091,1.004,0
+DatasetDescriber.describe(..),1,0,0.441,0.441,0.441,0
+DataPreprocessor.toMatrix(..),1,0,0.818,0.818,0.818,0
+DataPreprocessor.standardize(..),2,1,0.063,0.028,0.097,0
+PcaService.fit(..),2,1,4.077,0.288,7.865,2070
+Visualizer.drawScatter(..),1,0,1643.685,1643.685,1643.685,18693
+Visualizer.drawExplainedVariance(..),1,0,15.901,15.901,15.901,2930

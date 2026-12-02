@@ -1,0 +1,6 @@
+2026-12-02 17:42:53.764 ERROR [ExceptionHandlingAspect] [HATA] VERİ DOĞRULAMA HATASI | metot: PcaService.fit(..) | mesaj: PcaService.fit(..): bileşen sayısı 1 ile 4 arasında olmalı, gelen: 7
+2026-12-02 17:42:53.764 WARN  [IrisPcaApplication] Test 1 yakalandı: PcaService.fit(..): bileşen sayısı 1 ile 4 arasında olmalı, gelen: 7
+2026-12-02 17:42:53.764 ERROR [ExceptionHandlingAspect] [HATA] VERİ DOĞRULAMA HATASI | metot: DataPreprocessor.standardize(..) | mesaj: DataPreprocessor.standardize(..): satır 1 NaN/sonsuz değer içeriyor
+2026-12-02 17:42:53.764 WARN  [IrisPcaApplication] Test 2 yakalandı: DataPreprocessor.standardize(..): satır 1 NaN/sonsuz değer içeriyor
+2026-12-02 17:42:53.764 ERROR [ExceptionHandlingAspect] [HATA] DOSYA HATASI | metot: DatasetLoader.load(..) | mesaj: Dosya bulunamadı: olmayan_dosya.csv
+2026-12-02 17:42:53.765 WARN  [IrisPcaApplication] Test 3 yakalandı: Dosya bulunamadı: olmayan_dosya.csv
